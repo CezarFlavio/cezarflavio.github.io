@@ -37,3 +37,9 @@
     border-radius: 0.25rem;
   }
 }
+
+.header-menu a.header-idioma {
+  font-weight: 700;
+  border: 2px solid #141414;
+  border-radius: 0.25rem;
+}
